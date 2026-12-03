@@ -55,8 +55,8 @@ func TestGlobActorInfo(t *testing.T) {
  (flow-box-write (channel-pop done) :time-format "2006-01-02T15:04:05Z07:00"))`,
 		Expect: `/"{
   paths: \[
-    {is-dir: false mode: -rw-r--r-- modified-time: ".*Z" name: "testdata/bad.csv" size: 23}
-    {is-dir: false mode: -rw-r--r-- modified-time: ".*Z" name: "testdata/read-me.csv" size: 30}
+    {is-dir: false mode: "-rw-r--r--" modified-time: ".*Z" name: "testdata/bad.csv" size: 23}
+    {is-dir: false mode: "-rw-r--r--" modified-time: ".*Z" name: "testdata/read-me.csv" size: 30}
   \]
 }"/`,
 	}).Test(t)
